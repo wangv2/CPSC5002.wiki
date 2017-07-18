@@ -64,4 +64,21 @@ Constructors
    starts with public then name of the file 
    the constructor is always called in the paren after the new 
    Every object has a constructor, and if you don't write one, all of the values will automatically set to zero/false   
-    
+   a default constructor is written for you only if you do not write one
+   if you write a constructor, the program does not write one for you
+   so, if you want a constructor that will accept arguments and some with no arguments, you must write two constructors  
+
+Passing objects as arguments
+   you can pass the reference to an object as an argument 
+   allows you to manipulate the object that the variable is pointing to
+   it doesn't change the variable, but the object that it references  
+
+How to save zip from from modules  to eclipse 
+   file > import > find zip file > general > archive file > browse for it and open it > choose which file to save it as   
+
+Overloading methods and constructors 
+   when two more more methods in a class have the same name as long as their parameter lists are different 
+   ex: public int add(int num1, int num2) AND public int add(String str1, String str2) <-- two data types  
+   
+   
+   

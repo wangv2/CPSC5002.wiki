@@ -82,7 +82,7 @@ Overloading methods and constructors
    "binding" - when java find the correct overloaded method, by finding the correct signature   
 
 Working on the point example:   
-
+   the methods that are not static can be called whenever
    
    
    

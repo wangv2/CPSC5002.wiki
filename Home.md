@@ -51,3 +51,17 @@ Constructor
    abbreviated as ctor 
    default constructor is create if you don't make one, and they are set to zero 
    
+-------------------------------------------------------------------------------------------------------------------------
+Week 1, Tuesday - 6/18/17
+
+constructor/shadowing questions 
+   public Point ( double x, double y)
+      this.x = x;
+      this.y = y;  
+
+Constructors
+   usually it is public
+   starts with public then name of the file 
+   the constructor is always called in the paren after the new 
+   Every object has a constructor, and if you don't write one, all of the values will automatically set to zero/false   
+    

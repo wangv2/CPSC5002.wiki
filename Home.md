@@ -79,6 +79,10 @@ How to save zip from from modules  to eclipse
 Overloading methods and constructors 
    when two more more methods in a class have the same name as long as their parameter lists are different 
    ex: public int add(int num1, int num2) AND public int add(String str1, String str2) <-- two data types  
+   "binding" - when java find the correct overloaded method, by finding the correct signature   
+
+Working on the point example:   
+
    
    
    

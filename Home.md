@@ -83,6 +83,15 @@ Overloading methods and constructors
 
 Working on the point example:   
    the methods that are not static can be called whenever
+   examples of overloading methods in case user puts in points in different formats 
+
+toString method
+   write a toString method example: 
+   public String toString() {
+      return "Point(x=" + getX() + ", y = " + getY() + ")");
+   }
    
-   
+Static methods
+   anyone can call it even without an object
+   use the class name to access it
    

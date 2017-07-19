@@ -93,5 +93,39 @@ toString method
    
 Static methods
    anyone can call it even without an object
-   use the class name to access it
+   use the class name to access it  
+
+-------------------------------------------------------------------------------------------------------------------------
+Week 1, Wednesday 6/18/17
+
+Quiz1 
+public class Name {
+   private String first; 
+   private string last;
+
+   public Name() {
+      first = ""; 
+      last = ""; 
+   }
+   public Name(String f, String l) {
+      first = f; 
+      land = l;
+   }
+
+   public String getFirst() {
+      return first; 
+   }
+   public void setFirst(String f) {
+      first = f; 
+   }
+   public getLast() {
+      return last; 
+   }
+   public setLast(String l) {
+      last = l;
+   }
+   public String getFullName() {
+      return first + "" + last; 
+   }
+}
    

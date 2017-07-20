@@ -98,7 +98,7 @@ Static methods
 -------------------------------------------------------------------------------------------------------------------------
 Week 1, Wednesday 6/18/17
 
-Quiz1 
+QUIZ 1
 public class Name {
    private String first; 
    private string last;
@@ -127,5 +127,38 @@ public class Name {
    public String getFullName() {
       return first + "" + last; 
    }
-}
+}  
+
+-to test classes:
+   -sometimes people put in a main method to test the class 
+   -then create a new object and test of the the class methods 
+
+
+Chapter 8: a second look at classes and objects 
+
+
+-Types of members in a class: 
+   -fields, methods and classes (these can be private, public, protected) 
+   -if you have a class (Foo) in a class (X), you call the embedded class with the .operators as such: X.Foo
+
+
+-static or not? 
+   -is it a class (field or method) or is it an instance (field or method)? 
+
+
+-Review of instance fields and methods
+   -Java Memory Model 
+      -code - methods byte codes 
+      -use static to access class data, one copy 
+      -execution stack - constantly growing and shrinking, things "push"(method call) and "pop" (method return), holds: local variables, where I am in each method currently executing
+      -heap - all objects (instances of classes), key word new   
+
+-Static class Members
+   -they don't belong to a single instance of a class
+   -use the class name instead of the instance name to access 
+   -"do not let this guy have access to an object"
+
+
+   
+   
    

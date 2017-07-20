@@ -158,6 +158,8 @@ Chapter 8: a second look at classes and objects
    -use the class name instead of the instance name to access 
    -"do not let this guy have access to an object"
 
+-------------------------------------------------------------------------------------------------------------------------
+Week 1, Thursday - 6/20/17
 
    
    

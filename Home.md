@@ -161,6 +161,14 @@ Chapter 8: a second look at classes and objects
 -------------------------------------------------------------------------------------------------------------------------
 Week 1, Thursday - 6/20/17
 
+
+enumerated types
+   aka enum
+   used to list out the possible data types in a class 
+   convention is to think of them like constants have them capitalized
+   general format: enum ClassName { };
+   enum Weekday {SUNDAY, MONDAY, TUESDAY, SATURDAY};
+   Weekday X = Weekday.SUNDAY; (to differentiate from the enum SUNDAY)7878878
    
    
    

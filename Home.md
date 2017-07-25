@@ -169,6 +169,14 @@ enumerated types
    general format: enum ClassName { };
    enum Weekday {SUNDAY, MONDAY, TUESDAY, SATURDAY};
    Weekday X = Weekday.SUNDAY; (to differentiate from the enum SUNDAY)7878878
+
+------------------------------------------------------------------------------------------------------------------------
+Week 2, Monday - 6/24/17
+
+- Model view controller 
+   -model: do the "math" here, doesn't know about user (TicTacToe model) 
+   -view: knows about model and interacts with the user (TacTacToe game) 
+   -controller: main (p1.java) 
    
    
    

@@ -177,6 +177,30 @@ Week 2, Monday - 6/24/17
    -model: do the "math" here, doesn't know about user (TicTacToe model) 
    -view: knows about model and interacts with the user (TacTacToe game) 
    -controller: main (p1.java) 
+
+-------------------------------------------------------------------------------------------------------------------------
+Week 2, Tuesday = 6/25/17
+
+QUIZ 3
+
+public class RockPaperScissors {
+   private static enum Value {ROCK, PAPER, SCISSORS};  
+   private Value next = Value.ROCK; 
+   private Value value; 
+
+   public RockPaperScissors() {
+      value = next;
+      if (next == Value.ROCK) 
+         next = Value.PAPER;
+      else if (next == Value.PAPER)
+         next = Value.SCISSORS;
+      else 
+         next = Value.ROCK;
+   }
+   public Value getValue() {
+      return value; 
+   }
+}
    
    
    

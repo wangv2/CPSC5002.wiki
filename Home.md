@@ -1,5 +1,5 @@
 BOOT CAMP 1  
-Week 1, Monday 6/17/17  
+Week 1, Monday 7/17/17  
 
 Week 1 - ch. 6,8
 Week 2 - ch. 20
@@ -52,7 +52,7 @@ Constructor
    default constructor is create if you don't make one, and they are set to zero 
    
 -------------------------------------------------------------------------------------------------------------------------
-Week 1, Tuesday - 6/18/17
+Week 1, Tuesday - 7/18/17
 
 constructor/shadowing questions 
    public Point ( double x, double y)
@@ -96,7 +96,7 @@ Static methods
    use the class name to access it  
 
 -------------------------------------------------------------------------------------------------------------------------
-Week 1, Wednesday 6/18/17
+Week 1, Wednesday 7/18/17
 
 QUIZ 1
 public class Name {
@@ -159,7 +159,7 @@ Chapter 8: a second look at classes and objects
    -"do not let this guy have access to an object"
 
 -------------------------------------------------------------------------------------------------------------------------
-Week 1, Thursday - 6/20/17
+Week 1, Thursday - 7/20/17
 
 
 enumerated types
@@ -171,7 +171,7 @@ enumerated types
    Weekday X = Weekday.SUNDAY; (to differentiate from the enum SUNDAY)7878878
 
 ------------------------------------------------------------------------------------------------------------------------
-Week 2, Monday - 6/24/17
+Week 2, Monday - 7/24/17
 
 - Model view controller 
    -model: do the "math" here, doesn't know about user (TicTacToe model) 
@@ -179,7 +179,7 @@ Week 2, Monday - 6/24/17
    -controller: main (p1.java) 
 
 -------------------------------------------------------------------------------------------------------------------------
-Week 2, Tuesday = 6/25/17
+Week 2, Tuesday = 7/25/17
 
 QUIZ 3
 
@@ -203,7 +203,15 @@ public class RockPaperScissors {
 }
 
 --------------------------------------------------------------------------------------------------------------------------
-Week 2, Wednesday - 6/26/17
+Week 3, Monday - 7/31/17
+
+using arrays for stacks
+-push: make sure the array is not already filled up
+-pop: make sure the stack is not empty, throw exception if is empty 
+-peek: make sure the stack is not empty, throw exception if is empty
+
+using linked lists for stacks 
+
 
 
    

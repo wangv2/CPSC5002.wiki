@@ -212,8 +212,31 @@ using arrays for stacks
 
 using linked lists for stacks 
 
+-----------------------------------------------------------------------------------------------------------------------
+Week 3, Wednesday - 8/1/17
+
+Quiz 4 
+private boolean inFirstHalf(Node p) {
+   int position = 0; 
+   for (Node q = head; q != p && q != null; q = p.next) {
+      position++; 
+   }
+   //what if we never found p? 
+   int count = 0; 
+   for (Node q  = head; q != null; q = q.next) {
+      count++; 
+   }
+   return 2*position <= count;
+}
 
 
+ADT: abstract data type
+-stack (operations: push, pop, peek, empty, size)
+ when you pop the stack, you should set the popped item to null so the garbage collector can get it 
+-queue (enqueue - at back , dequeue - in front, empty, peek, size) 
+       
    
+   
+    
    
    

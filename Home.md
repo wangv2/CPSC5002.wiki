@@ -235,7 +235,15 @@ ADT: abstract data type
  when you pop the stack, you should set the popped item to null so the garbage collector can get it 
 -queue (enqueue - at back , dequeue - in front, empty, peek, size) 
        
-   
+--------------------------------------------------------------------------------------------------------------------------
+WEEK 3 - Wednesday 
+Generic classes 
+
+things to be aware of:
+- don't use primitive data types (use wrapper classes instead) 
+- you can't do a new E () - java won't be able to know what E is at run time 
+- you can't have a static variable of type E 
+- add "static <E>" before class name when you use a generic type 
    
     
    

@@ -268,5 +268,44 @@ Lab 9
 - Right click on file > new > JUnit Test Case (click generate comments, and choose JUnit 4) > next 
 - @Test(expected = IllegalAgrumentException.class) 
 
+---------------------------------------------------------------------------------------------------------------------
+WEEK 4 - Tuesday 
+array, linked list, arraylist implementation of stacks and queues for final!! 
+
+QUIZ 6 array list implementation of a stack. 
+import java.util.ArrayList; 
+import java.util.EmptyStackException; 
+
+public class Quiz6<E> {
+   private ArrayList<E> stack; 
+
+   public Quiz6() {
+      stack = new ArrayList<E>();
+   }
+
+   public boolean empty() {
+      return stack.isEmpty();
+   }
+
+   public void push(E data) {
+      stack.add(data);
+   }
+
+   public E peek() {
+      if (empty())
+         throw new EmptyStackException();
+      return stack.get(stack.size() -1);
+   }
+
+   public E pop() {
+      E data = peek(); 
+      stack.remove(stack.size() - 1); 
+      return data; 
+   } 
+
+}
+
+
+
 
    

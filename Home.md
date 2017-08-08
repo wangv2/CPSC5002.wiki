@@ -243,8 +243,30 @@ things to be aware of:
 - don't use primitive data types (use wrapper classes instead) 
 - you can't do a new E () - java won't be able to know what E is at run time 
 - you can't have a static variable of type E 
-- add "static <E>" before class name when you use a generic type 
+- add "static <E>" before class name when you use a generic type \
+
+------------------------------------------------------------------------------------------------------------------------
+WEEK 4 - Monday
+J- unit testing, Exceptions 
+
+Testing 
+- Part of the design process (very must like javadoc documentation) 
+- Does it work? (does it behave as specified?) - usually the number 1 important thing 
+- Software is constantly changing (new features, fixing problems) - worry about regression 
+- Does this piece work? (aka unit testing) - glass box testing, would like to automate running these tests 
+- Does everything work together? (integration testing) - black box testing 
+- Some other tests: stress testing, volume testing, disaster testing 
    
-    
-   
+- @Test - put before method header and the testing method will run 
+- @Ignores - put before method header and the testing method will NOT run 
+- @Setup, @Before, @BeforeClass, @After, @AfterClass (Avoid these guys for this class) 
+- assertTrue, assertFalse, 
+- assertEquals(label, expected, expression) expected == expression 
+- assertSame(label, expected, expression) expected.equals(expression) - Can use assertNotSame for copy and append methods
+
+Lab 9 
+- Right click on file > new > JUnit Test Case (click generate comments, and choose JUnit 4) > next 
+- @Test(expected = IllegalAgrumentException.class) 
+
+
    

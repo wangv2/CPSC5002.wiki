@@ -302,10 +302,78 @@ public class Quiz6<E> {
       stack.remove(stack.size() - 1); 
       return data; 
    } 
-
 }
 
+LINKED LIST IMPLEMENTATION OF QUEUE - ctor, dequeue, enqueue, peek, empty, toString, Equals 
+delete/dequeue from head
+add/enqueue from tail 
 
+public class Queue<E> {
+   private class Node {
+      public E data; 
+      public Node next; 
+      public Node(E data, Node next) {
+         this.data = data;
+         this.next = next;
+      }
+   }
+   private Node head, tail; 
+
+   public Queue() {
+      head = null; 
+      tail = null; 
+   }
+   
+   public E dequeue() {
+      E data = peek();
+      //now delete head node from linked list
+      head = head.next; 
+      if (head == null)
+         tail = null;
+      return data; 
+   } 
+
+   public void enqueue(E data) {
+      if (tail != null) {
+         tail.next = new Node(data, null);
+         tail = tail.next;
+      } else {
+         tail = new Node)data, null);
+         head = tail; 
+      } 
+   } 
+ 
+   public E peek() {
+      if (empty())
+         throw new IllegalStateException("can't peek an empty stack");
+      return head.data; 
+   }
+
+   public boolean empty() {
+      return head==null;
+   }
+
+   public String toString() {
+      Arraylist<String> dataStrings = new ArrayList<>(); //for building a string! populate with each Node element 
+      for (Node p = head; p != null; p = p.next)         //parses through linked list and adds everything to arraylist
+         dataStrings.add(p.data.toString());
+      return String.join(", ", dataStrings);
+   }
+
+   public boolean equals(Queue <E> other) {
+      if (this == other) 
+         return true; 
+      Node p = this.head; 
+      Node q = other.head; 
+      while (p != null && q != null) {
+         if (!p.data.equals(q.data));
+            return false; 
+         p = p.next; 
+         q = q.next;  
+      }
+      return p == null && q == null;
+   }
+}
 
 
    

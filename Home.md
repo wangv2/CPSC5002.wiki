@@ -1,10 +1,12 @@
-BOOT CAMP 1  
+### BOOT CAMP 1  
 Week 1, Monday 7/17/17  
 
+# Overview 
 Week 1 - ch. 6,8
 Week 2 - ch. 20
 Week 3 - ch. 21
 Week 4 - odds and ends 
+
 
 Javadoc comments that go before methods 
 /**  
@@ -13,30 +15,34 @@ Use this space to explain your methods to users/clients
  
 Include a license header with /* */ type of comments and include the comment so graders can access code  
 
-Lab 1 Notes: 
-if (i==j)
-if (i+j = row total)  
+# Lab 1 Notes: 
+   *if (i==j)
+   *if (i+j = row total)  
 
-Classes  
-   a class represents a piece of data that goes together  
-   instance data: variables that are declared at the class level, Example: public double x; and public double y; 
-   to use instance data, you must create the object in memory. Example: Point p1 = new Point();
-   to assign the instance data value example: p1.x = 1.6; and p1.y = 1.2;
-   The minimum stuff that goes with a class: the data that will be held in it 
-   each new instance of an object has its own instance data 
-   class is the blueprint, while the object/instance is the house  
+# Classes  
+   *a class represents a piece of data that goes together  
+   *instance data: variables that are declared at the class level, Example: public double x; and public double y; 
+   *to use instance data, you must create the object in memory. Example: Point p1 = new Point();
+   *to assign the instance data value example: p1.x = 1.6; and p1.y = 1.2;
+   *The minimum stuff that goes with a class: the data that will be held in it 
+   *each new instance of an object has its own instance data 
+   *class is the blueprint, while the object/instance is the house  
 
-method formats
-   accessSpecifer returnType methodName (parameterList)
 
-Access types 
-   set/setters/mutators 
-   get/getters/accessors  
+# method formats
+   * accessSpecifer returnType methodName (parameterList)
 
-Data hiding
-   when the instance data is private  
-   + public interface in UML 
-   - private in UML
+
+# Access types 
+   * set/setters/mutators 
+   * get/getters/accessors  
+
+
+# Data hiding
+   * when the instance data is private  
+   * + public interface in UML 
+   * - private in UML
+
 
 Stale data
     some data is the result of a calculation 
